@@ -29482,3 +29482,62 @@ resources:
   url:
   - https://zenodo.org/records/24373035
   - https://doi.org/10.5281/zenodo.24373035
+- authors:
+  - Zobel, Thomas
+  description: 'Dr. Thomas Zobel presented this talk at the 11th RDM4Mic Meeting on
+    7 October 2026 in Cologne, Germany. Drawing on microscopy workflows at the M&uuml;nster
+    Imaging Network, the talk asks a practical research data management question:
+    how can researchers capture the context of an acquisition while the sample, experiment
+    and imaging conditions are still in front of them?
+
+    MetaFold starts at the point where researchers already need to create a project
+    folder for their data: at the microscope or another acquisition system. Rather
+    than creating an empty folder and documenting the experiment later at their desk,
+    researchers select a reusable template and enter the information relevant to the
+    task at hand. When the project is created, MetaFold generates the folder structure
+    and saves the metadata alongside the research data as both machine-readable JSON
+    and a human-readable HTML readme. Where integrations are configured, the same
+    step can create corresponding records in an electronic lab notebook such as eLabFTW
+    or in the OMERO image data management system and link them to the local project.
+
+    The talk also illustrates how first-mile capture supports later work. The Project
+    Scanner reads metadata from existing project folders, enabling researchers to
+    find acquisitions by their properties through faceted search rather than relying
+    on filenames. Links between projects help trace an analysis back to its source
+    acquisition. MetaFold is an open-source, local-first, domain-agnostic application
+    designed to complement rather than replace existing laboratory and research data
+    management systems.'
+  license: cc-by-4.0
+  name: 'MetaFold: Lightweight, Domain-Agnostic Metadata Bridge & Capture for the
+    First Mile of Data Management'
+  num_downloads: 2
+  publication_date: '2026-11-30'
+  submission_date: '2026-12-02T08:37:02.590734'
+  url:
+  - https://zenodo.org/records/24681050
+  - https://doi.org/10.5281/zenodo.24681050
+- authors:
+  - Kuttler, Fabien
+  description: 'The xcde file, aquired by MetaXpress, cannot be open with BioFormats
+    version 8.5.0. When opening it, it throws the error described in that post: https://forum.image.sc/t/support-for-in-carta-hcs-files/97144/4.
+
+    This subsmission contains 3 dataset
+
+
+    a simple multi-channel without Z
+
+    a multi-channel multi-Z (same number of Z for each channel) + the Z-projected
+    dataset
+
+    a multi-channel multi-Z (NOT the same number of Z for each channel) + the Z-projected
+    dataset
+
+    '
+  license: cc-by-4.0
+  name: xcde files aquired by MetaXpress HCS microscope
+  num_downloads: 1
+  publication_date: '2026-12-01'
+  submission_date: '2026-12-02T08:38:09.444835'
+  url:
+  - https://zenodo.org/records/24465906
+  - https://doi.org/10.5281/zenodo.24465906
