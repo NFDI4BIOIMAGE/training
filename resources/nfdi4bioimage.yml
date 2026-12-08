@@ -29541,3 +29541,68 @@ resources:
   url:
   - https://zenodo.org/records/24465906
   - https://doi.org/10.5281/zenodo.24465906
+- authors:
+  - "M\xFCller, Maximilian E."
+  - Heber, Maximilian
+  description: NFDI4BIOIMAGE ist ein seit 2023 bestehendes Konsortium der Nationalen
+    Forschungsdaten Infrastruktur (NFDI) und befasst sich mit dem Forschungsdatenmanagement
+    in der Mikroskopie und biologischen Bildgebung. Als bundesweite Gemeinschaft aus
+    Forschenden, Bildgebungsspezialist*innen und Datenexpert*innen, welche mit biologischen
+    Bilddaten arbeiten, unterst&uuml;tzt NFDI4BIOIMAGE alle, die Mikroskopie- und
+    Bioimage-Daten erstellen, analysieren oder verwalten. Ziel ist es, Bilddaten leichter
+    auffindbar, zug&auml;nglicher, wiederverwendbar und gemeinsam nutzbar zu machen,
+    indem praktische Werkzeuge, klare Anleitungen und praxisorientierte Schulungen
+    bereitgestellt werden. In diesem Vortrage werden die Dienste und Angebote des
+    Konsortiums vorgestellt.
+  license: cc-by-4.0
+  name: Forschungsdatenmanagement in der Mikroskopie und der biologischen Bildgebung
+  num_downloads: 24
+  publication_date: '2026-12-04'
+  submission_date: '2026-12-08T22:16:50.249210'
+  url:
+  - https://zenodo.org/records/24817262
+  - https://doi.org/10.5281/zenodo.24817262
+- authors:
+  - Corbat, Agustin Andres
+  - PIETRASANTA, LIA
+  description: 'Poster presented by Agustin Corbat at the LABI Meeting 2026.
+
+    The Global BioImage Analysts&rsquo; Society (GloBIAS) is a worldwide association
+    for all interested in bioimage&nbsp;analysis, aiming to empower researchers to
+    quantify&nbsp;biological systems by analysing image data from&nbsp;microscopes.
+    We promote the exchange of knowledge and experience through various activities,
+    and provide&nbsp;professional development opportunities for analysts at all career
+    stages, ensuring sustainable growth of expertise&nbsp;within the community. This,
+    and your commitment, will&nbsp;then become the force to push the bioimage analysis
+    field&nbsp;forward. We welcome you to become a GloBIAS member!'
+  license: cc-by-4.0
+  name: 'GloBIAS: Strengthening the Foundations of Bioimage Analysis'
+  num_downloads: 7
+  publication_date: '2026-11-23'
+  submission_date: '2026-12-08T22:18:02.337798'
+  url:
+  - https://zenodo.org/records/24750028
+  - https://doi.org/10.5281/zenodo.24750028
+- authors:
+  - Corbat, Agustin Andres
+  description: 'The talk was presented at GloBIAS 2026 Workshop Dortmund in the session
+    called BIAS Curriculum for 2030.
+
+    Slides for the talk at the GloBIAS Annual Meeting 2026 (20 min + 10 min Q&amp;A).
+    Agust&iacute;n Corbat, Facultad de Ciencias Exactas y Naturales, Universidad de
+    Buenos Aires &middot; acorbat@df.uba.ar
+
+    The talk presents how bioimage analysts often come from diverse paths and could
+    really benefit from having a core list of modules to serve as curricula to better
+    define their career. It also describes how many modules could have different flavours
+    depending on the public attending the workshop or course.&nbsp;
+
+    Live slides: https://acorbat.github.io/20261113_BIA_Curriculum_Talk/'
+  license: cc-by-4.0
+  name: 'From Diverse Paths to a Common Core: Kickstarting a Bioimage Analysis Curriculum'
+  num_downloads: 1
+  publication_date: '2026-11-13'
+  submission_date: '2026-12-08T22:18:02.758454'
+  url:
+  - https://zenodo.org/records/24344771
+  - https://doi.org/10.5281/zenodo.24344771
