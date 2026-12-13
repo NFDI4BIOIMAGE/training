@@ -27039,8 +27039,9 @@ resources:
   url:
   - https://zenodo.org/records/20024684
   - https://doi.org/10.5281/zenodo.20024684
+  uuid: 2908919e-279a-4991-bf7c-f4c5a6bee8cd
 - authors:
-  - "M\xFCller, Maximilian E."
+  - Müller, Maximilian E.
   description: 'This presentation was developed by NFDI4BIOIMAGE and held online as
     part of the CRC 1551 Data Week on 05. May 2026.
 
@@ -27064,6 +27065,7 @@ resources:
   url:
   - https://zenodo.org/records/20039402
   - https://doi.org/10.5281/zenodo.20039402
+  uuid: f3d7af8a-5342-42be-ad5d-27725232f0d1
 - authors:
   - Goble, Carole
   description: 'Invited keynote for&nbsp;
@@ -27077,6 +27079,7 @@ resources:
   url:
   - https://zenodo.org/records/19949157
   - https://doi.org/10.5281/zenodo.19949157
+  uuid: d21182a0-b0e9-4f2c-8c3f-d16175c39f73
 - authors:
   - Wendt, Jens
   description: 'Presentation held at the Data Stewardship Knowledge Exchange Event
@@ -27097,6 +27100,7 @@ resources:
   url:
   - https://zenodo.org/records/20271104
   - https://doi.org/10.5281/zenodo.20271104
+  uuid: ddeda0ed-69c2-4c6d-9b2f-aa8b820b26a1
 - authors:
   - Fuchs, Vanessa Aphaia Fiona
   description: 'In this workshop the participants get an introduction to OMERO and
@@ -27116,6 +27120,7 @@ resources:
   url:
   - https://zenodo.org/records/19366801
   - https://doi.org/10.5281/zenodo.19366801
+  uuid: 9bb86d41-4483-4439-9136-03f8bcb76713
 - authors:
   - Fuchs, Vanessa Aphaia Fiona
   description: This publication contains the slides from the presentation "NFDI -
@@ -27130,10 +27135,11 @@ resources:
   url:
   - https://zenodo.org/records/19352622
   - https://doi.org/10.5281/zenodo.19352622
+  uuid: edbf374c-62d9-49ac-a275-9fd9dc67838c
 - authors:
   - Wetzker, Cornelia
   - Ahmadi, Mohsen
-  - "Kroo\xDF, Ksenia"
+  - Krooß, Ksenia
   - Wendt, Jens
   - Boissonnet, Tom
   description: 'The slides are part of a hands-on session that demonstrates the usage
@@ -27166,6 +27172,7 @@ resources:
   url:
   - https://zenodo.org/records/20610539
   - https://doi.org/10.5281/zenodo.20610539
+  uuid: 61f005f6-0a84-4d20-8af2-decde967e122
 - authors:
   - Moore, Josh
   - Schmidt, Christian
@@ -27177,7 +27184,7 @@ resources:
   - Sun, Yi
   - Zobel, Thomas
   - Wendt, Jens
-  - "Gr\xFCning, Bj\xF6rn"
+  - Grüning, Björn
   - Kunis, Susanne
   - Blank-Burian, Markus
   - Trivedi, Ami
@@ -27186,7 +27193,7 @@ resources:
   - Scherle, Michael
   - Massei, Riccardo
   - Wetzker, Cornelia
-  - "M\xFCller, Maximilian"
+  - Müller, Maximilian
   - Baldenius, Marie
   - Mohr, Inga
   - Fuchs, Vanessa
@@ -27310,6 +27317,7 @@ resources:
   url:
   - https://zenodo.org/records/20509378
   - https://doi.org/10.5281/zenodo.20509378
+  uuid: fbc2449e-6f23-4fb3-9ca8-d979fa6b3b85
 - authors:
   - Haase, Robert
   description: 'In&nbsp; this presentation we learn&nbsp; about the impact of generative
@@ -27336,6 +27344,7 @@ resources:
   url:
   - https://zenodo.org/records/20512957
   - https://doi.org/10.5281/zenodo.20512957
+  uuid: b820a9f3-b783-4ecb-8d7d-e1e80c21f827
 - authors:
   - Moore, Josh
   description: '40 Minute talk presented to the BINA Insights and Educational Tools
@@ -27350,6 +27359,7 @@ resources:
   url:
   - https://zenodo.org/records/20275730
   - https://doi.org/10.5281/zenodo.20275730
+  uuid: 37047c27-c66d-4828-8b20-6a74603ba36b
 - authors:
   - Kemmer, Isabel
   - Euro-BioImaging ERIC
@@ -27382,6 +27392,7 @@ resources:
   url:
   - https://zenodo.org/records/20152438
   - https://doi.org/10.5281/zenodo.20152438
+  uuid: 883d3eef-29da-4d91-8215-7f6c30c6bc98
 - authors:
   - Theart, Rensu
   - Levet, Florian
@@ -27407,6 +27418,7 @@ resources:
   url:
   - https://zenodo.org/records/20386408
   - https://doi.org/10.5281/zenodo.20386408
+  uuid: 368a073e-e0fd-45ee-b035-f5c724007091
 - authors:
   - Lubiana, Tiago
   description: Presentation at the "Shaping a Distributed Bioimaging Infrastructure
@@ -27421,6 +27433,7 @@ resources:
   url:
   - https://zenodo.org/records/20799310
   - https://doi.org/10.5281/zenodo.20799310
+  uuid: a16d23db-5794-4abc-8030-67be7cb9a397
 - authors:
   - Soltwedel, Johannes Richard
   description: Presentation slides for talk of Johannes Soltwedel at 2026 ELMI conference
@@ -27433,6 +27446,7 @@ resources:
   url:
   - https://zenodo.org/records/20708139
   - https://doi.org/10.5281/zenodo.20708139
+  uuid: bfa19ff5-c424-43d0-b68b-f0fd27985803
 - authors:
   - Schaefer, Lisa-Marie
   description: 'Core facilities rely on user feedback and needs assessments, but how
@@ -27455,6 +27469,7 @@ resources:
   url:
   - https://zenodo.org/records/20721658
   - https://doi.org/10.5281/zenodo.20721658
+  uuid: 2094b079-f4a6-47e6-bcc2-4d503dfe0d97
 - authors:
   - German BioImaging - Team Training
   description: 'This video from the German BioImaging Team Training and Knowledge
@@ -27467,14 +27482,14 @@ resources:
     during this event and to encourage more people to contribute to this outreach
     event.'
   license: cc-by-4.0
-  name: "GerBI Team Training proudly presents Insights into ,T\xFCren auf mit der\
-    \ Maus'"
+  name: GerBI Team Training proudly presents Insights into ,Türen auf mit der Maus'
   num_downloads: 162
   publication_date: '2026-06-09'
   submission_date: '2026-06-23T13:44:44.436155'
   url:
   - https://zenodo.org/records/20614751
   - https://doi.org/10.5281/zenodo.20614751
+  uuid: 141ed738-e309-4af6-8f0b-1d73c5946e47
 - authors:
   - Hamacher, Anna B.
   description: Minimal dataset to test Brightfield and Digital Phase Contrast images
@@ -27488,39 +27503,41 @@ resources:
   url:
   - https://zenodo.org/records/20799564
   - https://doi.org/10.5281/zenodo.20799564
+  uuid: 8a21bb73-4efd-4147-8655-fe12aa35c406
 - authors:
   - Busse, Christian
-  - "F\xF6rstner, Konrad U."
+  - Förstner, Konrad U.
   - Pigeot, Iris
   - Stegle, Oliver
   - Weidtkamp-Peters, Stefanie
   license: cc-by-4.0
-  name: "Gemeinsame Erkl\xE4rung der BioMed-Konsortien der Nationalen Forschungsdateninfrastruktur\
-    \ (NFDI) zur Einrichtung eines Fachbereichs Biomedizin"
+  name: Gemeinsame Erklärung der BioMed-Konsortien der Nationalen Forschungsdateninfrastruktur
+    (NFDI) zur Einrichtung eines Fachbereichs Biomedizin
   num_downloads: 0
   publication_date: '2026-07-10'
   submission_date: '2026-07-14T12:18:42.867497'
   url:
   - https://zenodo.org/records/21294122
   - https://doi.org/10.5281/zenodo.21294122
+  uuid: b8e2e053-8757-4765-aaec-f0ef349133c3
 - authors:
   - Ebert, Barbara
   - Ewert, Frank
-  - "F\xF6rstner, Konrad U."
-  - "Gl\xF6ckner, Frank Oliver"
+  - Förstner, Konrad U.
+  - Glöckner, Frank Oliver
   - Keller, Christin
   - McHardy, Alice Carolyn
   - von Suchodoletz, Dirk
   - Weidtkamp-Peters, Stefanie
   - Baldenius, Marie Tovelill
-  - "Bo\xDFe, Sophie"
+  - Boße, Sophie
   - Ebeling, Mary-Ann
   - Engel, Judith
   - Gerber, Anja
   - Gillis, Rosalind
   - Hoffmann, Carsten
-  - "M\xFChlhaus, Timo"
-  - "R\xF6der, Juliane"
+  - Mühlhaus, Timo
+  - Röder, Juliane
   - Schmale Rodrigues, Cristina
   - Schmidt, Christian
   - Scholz, Uwe
@@ -27549,8 +27566,9 @@ resources:
   url:
   - https://zenodo.org/records/21235788
   - https://doi.org/10.5281/zenodo.21235788
+  uuid: e324a488-950c-4bee-9634-31e3dfead78d
 - authors:
-  - "M\xFCller, Maximilian E."
+  - Müller, Maximilian E.
   - Wendt, Jens
   description: '
 
@@ -27586,6 +27604,7 @@ resources:
   url:
   - https://zenodo.org/records/21155175
   - https://doi.org/10.5281/zenodo.21155175
+  uuid: 6eb27f17-3a3d-4d11-8c07-96b3f0b9baba
 - authors:
   - Euro-BioImaging ERIC
   description: Horizon Europe-funded EVOLVE Deliverable 8.4 - Report on monitoring
@@ -27606,6 +27625,7 @@ resources:
   url:
   - https://zenodo.org/records/21032233
   - https://doi.org/10.5281/zenodo.21032233
+  uuid: d8edf0e7-8c50-424e-822b-03ba73a76163
 - authors:
   - Euro-BioImaging ERIC
   description: 'Horizon Europe-funded EVOLVE Deliverable 8.1 - Report on monitoring
@@ -27626,6 +27646,7 @@ resources:
   url:
   - https://zenodo.org/records/21031163
   - https://doi.org/10.5281/zenodo.21031163
+  uuid: f4da3d24-2eb1-4bfd-b370-cec68a080985
 - authors:
   - Euro-BioImaging ERIC
   description: Horizon Europe-funded EVOLVE Deliverable 5.1 - Gap analysis identifying
@@ -27647,6 +27668,7 @@ resources:
   url:
   - https://zenodo.org/records/21027072
   - https://doi.org/10.5281/zenodo.21027072
+  uuid: 5fbb205f-7e77-4fa8-8f5b-17c72d1d00f6
 - authors:
   - Euro-BioImaging ERIC
   description: 'Horizon Europe-funded EVOLVE Deliverable 1.5 - List of socio-economic
@@ -27669,6 +27691,7 @@ resources:
   url:
   - https://zenodo.org/records/21025252
   - https://doi.org/10.5281/zenodo.21025252
+  uuid: 18bb697b-bc26-4e30-838e-af4298ead14d
 - authors:
   - Euro-BioImaging Data Steward Expert Group
   - Euro-BioImaging ERIC
@@ -27686,6 +27709,7 @@ resources:
   url:
   - https://zenodo.org/records/21131870
   - https://doi.org/10.5281/zenodo.21131870
+  uuid: 13ed4c45-c389-4851-9369-b06bc34da2fa
 - authors:
   - Paul, Maarten W.
   description: 'Example ND2 files in which well and site names were not properly extracted
@@ -27700,6 +27724,7 @@ resources:
   url:
   - https://zenodo.org/records/21162526
   - https://doi.org/10.5281/zenodo.21162526
+  uuid: 1458e9f6-9390-493b-aa09-990c00a21417
 - authors:
   - Haase, Robert
   description: 'In&nbsp; this slide deck we dive into generative artificial intelligence
@@ -27724,21 +27749,23 @@ resources:
   url:
   - https://zenodo.org/records/18879906
   - https://doi.org/10.5281/zenodo.18879906
+  uuid: efe86206-7e04-44cd-87f9-dbe40d20246e
 - authors:
   - Busse, Christian
-  - "F\xF6rstner, Konrad U."
+  - Förstner, Konrad U.
   - Pigeot, Iris
   - Stegle, Oliver
   - Weidtkamp-Peters, Stefanie
   license: cc-by-4.0
-  name: "Gemeinsame Erkl\xE4rung der BioMed-Konsortien der Nationalen Forschungsdateninfrastruktur\
-    \ (NFDI) zur Einrichtung eines Fachbereichs Biomedizin"
+  name: Gemeinsame Erklärung der BioMed-Konsortien der Nationalen Forschungsdateninfrastruktur
+    (NFDI) zur Einrichtung eines Fachbereichs Biomedizin
   num_downloads: 31
   publication_date: '2026-07-16'
   submission_date: '2026-07-21T12:25:47.443868'
   url:
   - https://zenodo.org/records/21402213
   - https://doi.org/10.5281/zenodo.21402213
+  uuid: a8c7c4d5-4ae1-48f4-bf0d-f7ae915a5fd1
 - authors:
   - Schmidt, Christian
   - Soltwedel, Johannes Richard
@@ -27785,6 +27812,7 @@ resources:
   url:
   - https://zenodo.org/records/21390101
   - https://doi.org/10.5281/zenodo.21390101
+  uuid: 4df2048a-b129-49cb-a441-4a1e664212d3
 - authors:
   - Schmidt, Christian
   - Sun, Yi
@@ -27833,6 +27861,7 @@ resources:
   url:
   - https://zenodo.org/records/21389852
   - https://doi.org/10.5281/zenodo.21389852
+  uuid: 0f7ca532-e14d-45bb-9a2e-cfbd9a9d4ec8
 - authors:
   - Fuchs, Vanessa Aphaia Fiona
   description: 'In dieser Pr&auml;sentation habe ich f&uuml;r Nikon Mitarbeiter:innen
@@ -27868,6 +27897,7 @@ resources:
   url:
   - https://zenodo.org/records/21374467
   - https://doi.org/10.5281/zenodo.21374467
+  uuid: 07f2b68a-a4b0-480c-9b1b-43cb2e48d6ac
 - authors:
   - Sivagurunathan, Suganya
   description: The slide deck is about "Reproducible workflows" for bioimage analysis
@@ -27881,6 +27911,7 @@ resources:
   url:
   - https://zenodo.org/records/21782259
   - https://doi.org/10.5281/zenodo.21782259
+  uuid: 7c07d886-ef20-4790-84c2-3f3ea3030a9c
 - authors:
   - Corbat, Agustin Andres
   description: 'Lecture about deep learning models and AI tools applied to bioimages
@@ -27911,6 +27942,7 @@ resources:
   url:
   - https://zenodo.org/records/21746499
   - https://doi.org/10.5281/zenodo.21746499
+  uuid: 28658c0e-aec6-4033-8b88-85ea19a2ca0b
 - authors:
   - Corbat, Agustin Andres
   description: 'Lecture about segmentation and quantification of bioimages and microscopy.
@@ -27941,6 +27973,7 @@ resources:
   url:
   - https://zenodo.org/records/21744286
   - https://doi.org/10.5281/zenodo.21744286
+  uuid: af47ae37-9cc5-48d1-a023-07c79fc89747
 - authors:
   - Corbat, Agustin Andres
   description: '
@@ -28000,15 +28033,16 @@ resources:
     herramienta, sino la l&oacute;gica general de construcci&oacute;n de pipelines
     transferibles entre plataformas.'
   license: cc-by-4.0
-  name: "Taller de Segmentaci\xF3n y Cuantificaci\xF3n de Im\xE1genes"
+  name: Taller de Segmentación y Cuantificación de Imágenes
   num_downloads: 1
   publication_date: '2026-07-29'
   submission_date: '2026-08-04T13:07:07.530322'
   url:
   - https://zenodo.org/records/21693542
   - https://doi.org/10.5281/zenodo.21693542
+  uuid: c7d9b930-69d6-4c04-9aa2-6bca053a7c36
 - authors:
-  - "Sch\xE4tz, Martin"
+  - Schätz, Martin
   description: 'Transitioning from a specialised bioimage analyst to an effective
     trainer presents unique pedagogical and operational challenges. This presentation
     outlines practical strategies, open-access resources, and modern digital workflows
@@ -28069,6 +28103,7 @@ resources:
   url:
   - https://zenodo.org/records/21827120
   - https://doi.org/10.5281/zenodo.21827120
+  uuid: 201fb47c-e273-47ac-bbc4-935c7356b7d4
 - authors:
   - Haase, Robert
   description: This slide deck contains a short presentation about responsible use
@@ -28083,6 +28118,7 @@ resources:
   url:
   - https://zenodo.org/records/21977243
   - https://doi.org/10.5281/zenodo.21977243
+  uuid: beef14ea-3885-4e92-b7d3-419945acdfb4
 - authors:
   - Sigaut, Lorena
   - Lecumberry, Federico
@@ -28110,14 +28146,15 @@ resources:
 
     '
   license: cc-by-4.0
-  name: "Gu\xEDa Pr\xE1ctica de An\xE1lisis de Bioim\xE1genes: C\xE1lculos de Im\xE1\
-    genes, Filtrado y Profundidad de Bits"
+  name: 'Guía Práctica de Análisis de Bioimágenes: Cálculos de Imágenes, Filtrado
+    y Profundidad de Bits'
   num_downloads: 0
   publication_date: '2026-08-18'
   submission_date: '2026-08-25T11:35:27.571470'
   url:
   - https://zenodo.org/records/22001264
   - https://doi.org/10.5281/zenodo.22001264
+  uuid: e2e974d9-23c1-4348-94bd-b370813baf31
 - authors:
   - Moore, Josh
   description: '20 Minute talk presented to the NFDI4LifeScience Conference2 &ndash;
@@ -28132,6 +28169,7 @@ resources:
   url:
   - https://zenodo.org/records/22206653
   - https://doi.org/10.5281/zenodo.22206653
+  uuid: d1d7beff-d6a6-4a29-a60a-893a8fd5d1b9
 - authors:
   - Corbat, Agustin Andres
   - Sigaut, Lorena
@@ -28340,13 +28378,14 @@ resources:
     de Ciencias Exactas y Naturales (FCEN - UBA),&nbsp;Latin America Bioimaging (LABI)
     y Global BioImaging / GloBIAS.'
   license: cc-by-4.0
-  name: "Taller de Fundamentos en An\xE1lisis de Bioim\xE1genes (Formaci\xF3n-de-Formadores)"
+  name: Taller de Fundamentos en Análisis de Bioimágenes (Formación-de-Formadores)
   num_downloads: 0
   publication_date: '2026-08-07'
   submission_date: '2026-09-08T15:03:53.096520'
   url:
   - https://zenodo.org/records/22647867
   - https://doi.org/10.5281/zenodo.22647867
+  uuid: 387027e7-92e7-4274-8e69-d7e268ecfdcc
 - authors:
   - Ferrante, Enzo
   description: 'Fundamentals on deep learning lecture. It was presented during the
@@ -28372,13 +28411,14 @@ resources:
 
     '
   license: cc-by-4.0
-  name: "Redes Neuronales para Analisis de Bioim\xE1genes"
+  name: Redes Neuronales para Analisis de Bioimágenes
   num_downloads: 0
   publication_date: '2026-08-05'
   submission_date: '2026-09-08T15:03:53.950951'
   url:
   - https://zenodo.org/records/22647693
   - https://doi.org/10.5281/zenodo.22647693
+  uuid: 9bb5caac-f28d-4d96-ae2f-fa8ebce1dddc
 - authors:
   - Sallaberry, Ignacio
   - Corbat, Agustin Andres
@@ -28393,6 +28433,7 @@ resources:
   url:
   - https://zenodo.org/records/22259997
   - https://doi.org/10.5281/zenodo.22259997
+  uuid: d5ba1e3b-b141-4c43-8d17-f1c18b67aa02
 - authors:
   - Wendt, Jens
   - Fuchs, Vanessa Aphaia Fiona
@@ -28455,19 +28496,20 @@ resources:
     Research Foundation) under the National Research Data Infrastructure &ndash; NFDI
     46/1 &ndash; 501864659.'
   license: cc-by-4.0
-  name: "Boosting Biodata Bootcamp 2026, Workshop #6: Research Data Management for\
-    \ Microscopy \u2013 OMERO"
+  name: 'Boosting Biodata Bootcamp 2026, Workshop #6: Research Data Management for
+    Microscopy – OMERO'
   num_downloads: 19
   publication_date: '2026-09-18'
   submission_date: '2026-09-22T15:28:33.213700'
   url:
   - https://zenodo.org/records/22831731
   - https://doi.org/10.5281/zenodo.22831731
+  uuid: 762c9a24-adc6-45a4-ba56-9921c1b12df3
 - authors:
   - Wetzker, Cornelia
   - Wendt, Jens
   - Massei, Riccardo
-  - "M\xFCller, Maximilian E."
+  - Müller, Maximilian E.
   - Ahmadi, Mohsen
   - Fuchs, Vanessa Aphaia Fiona
   description: 'The NFDI4BIOIMAGE consortium contributes to the growing landscape
@@ -28505,8 +28547,9 @@ resources:
   url:
   - https://zenodo.org/records/22870014
   - https://doi.org/10.5281/zenodo.22870014
+  uuid: c27146b0-a2c4-4567-b091-388685120532
 - authors:
-  - "M\xFCller, Maximilian E."
+  - Müller, Maximilian E.
   - Wetzker, Cornelia
   description: 'Dieses Poster von NFDI4BIOIMAGE gibt einen &Uuml;berblick &uuml;ber
     Tools und Services f&uuml;r das Forschungsdatenmanagement (FDM) in der Mikroskopie
@@ -28530,14 +28573,15 @@ resources:
     in Beratung, Lehre und Infrastruktur integriert werden k&ouml;nnen, um Forschende
     bei einem nachhaltigen und FAIR-konformen Umgang mit Bilddaten zu unterst&uuml;tzen.'
   license: cc-by-4.0
-  name: "FAIR durch den Forschungsdatenlebenszyklus: FDM-Tools, -Standards und -Services\
-    \ f\xFCr Mikroskopie und Bioimaging"
+  name: 'FAIR durch den Forschungsdatenlebenszyklus: FDM-Tools, -Standards und -Services
+    für Mikroskopie und Bioimaging'
   num_downloads: 2
   publication_date: '2026-09-23'
   submission_date: '2026-09-29T16:51:07.545299'
   url:
   - https://zenodo.org/records/22913386
   - https://doi.org/10.5281/zenodo.22913386
+  uuid: 4490b00a-4a79-4e5f-9c19-77008208135e
 - authors:
   - Carsten Fortmann-Grote
   - Olvera Cabrera, Daniel
@@ -28560,6 +28604,7 @@ resources:
   url:
   - https://zenodo.org/records/22806360
   - https://doi.org/10.5281/zenodo.22806360
+  uuid: d7937bb1-8f76-4eb7-8333-bed1c3516654
 - authors:
   - Euro-BioImaging ERIC
   description: Euro-BioImaging ERIC is the European landmark research infrastructure
@@ -28575,26 +28620,26 @@ resources:
   url:
   - https://zenodo.org/records/21470154
   - https://doi.org/10.5281/zenodo.21470154
-
+  uuid: 00292817-1c27-4f18-816f-3d5be1767da1
 - authors:
-  - "Hern\xE1ndez Serrano, Pedro V"
+  - Hernández Serrano, Pedro V
   - Vivas Romero, Maria
   description: "Original link to the event LCRDM Networking Day 2022\n\nIn this workshop,\
     \ we will discuss how to deconstruct the FAIR principles into the 6 basic steps\
     \ of Circular Research Data.&nbsp;\nThis way, teaching RDM becomes more practical,\
     \ especially with Interoperability and Reusability.&nbsp;\nThe participants will\
     \ also learn how to create FAIR training materials, i.e. machine and human-readable,\
-    \ complying with the FAIR digital objects specification.\n\nResources used in the\
-    \ workshop\n\n\n\tFAIR Metadata Wizard: maastrichtu-ids.github.io/fair-metadata-wizard/\n\
+    \ complying with the FAIR digital objects specification.\n\nResources used in\
+    \ the workshop\n\n\n\tFAIR Metadata Wizard: maastrichtu-ids.github.io/fair-metadata-wizard/\n\
     \tMetadata template for FAIR training material: bit.ly/FAIRmetadata\n\tCircular\
     \ Research Data Coursebook: maastrichtu-library.github.io/circular-research-data-coursebok/\n\
     \tWeb Slides:&nbsp;Circular Research Data Bootcamp: A use case for FAIR training\
     \ materials&nbsp;\n\n\nInstructor Bio: Pedro Is the Faculty Data Steward at the\
     \ Faculty of Science and Engineering, Maastricht University.&nbsp;\nHe centrally\
-    \ supports activities, policy development and technical infrastructure at the University\
-    \ Library for data stewardship professionalisation He recently got awarded the Netherlands\
-    \ eScience Center fellowship to coordinate activities on FAIR Research Software\
-    \ in his institution."
+    \ supports activities, policy development and technical infrastructure at the\
+    \ University Library for data stewardship professionalisation He recently got\
+    \ awarded the Netherlands eScience Center fellowship to coordinate activities\
+    \ on FAIR Research Software in his institution."
   license: cc-by-4.0
   name: 'Circular Research Data Bootcamp: A use case for FAIR training materials'
   num_downloads: 160
@@ -28603,7 +28648,7 @@ resources:
   url:
   - https://zenodo.org/records/7296920
   - https://doi.org/10.5281/zenodo.7296920
-  
+  uuid: 91655cfe-ef21-49c3-b143-8bd11416cb00
 - authors:
   - Robert-Wagner-INP
   - Dr. Mohsen Ahmadi
@@ -28615,15 +28660,16 @@ resources:
   name: Bioimaging-Data-Management-Workflow-for-Plasma-Medicine
   publication_date: '2026-06-23T07:47:23+00:00'
   submission_date: '2026-10-01T07:53:48.677714'
-  tags: 
+  tags:
   - Research Data Management
   - Notebook
   type: GitHub Repository
   url: https://github.com/INP-SDT/Bioimaging-Data-Management-Workflow-for-Plasma-Medicine
-  
+  uuid: 195ff645-5bb7-4b31-b8f6-3eb257622e7d
 - authors:
   - Beth Cimini
-  description: A chart describing several options for online deposition of light microscopy data
+  description: A chart describing several options for online deposition of light microscopy
+    data
   license: cc-by-4.0
   name: A comparison of repositories for deposition of light microscopy data
   num_downloads: 110
@@ -28632,26 +28678,26 @@ resources:
   url:
   - https://zenodo.org/records/7628604
   - https://doi.org/10.5281/zenodo.7628604
-  
+  uuid: 8ec2d7d1-c024-43ed-9cfd-f9a4908d3025
 - authors:
   - Jones, Martin
   description: '
-  
-  
+
+
     Presentation from IMC21 in Liverpool, given on Thursday 3rd September in the&nbsp;Enabling
     Technologies - Machine Learning in Biological Imaging&nbsp;session.
-  
+
     Title
-  
+
     Building Together: Open Tools, AI Segmentation, and Community Infrastructure for
     Volume EM data analysis
-  
+
     Abstract
-  
+
     Volume electron microscopy is generating ultrastructural datasets of unprecedented
-    scale and complexity, but the tools and expertise needed to extract biological meaning
-    from these data have struggled to keep pace.&nbsp;
-  
+    scale and complexity, but the tools and expertise needed to extract biological
+    meaning from these data have struggled to keep pace.&nbsp;
+
     I''ll begin by outlining some AI-based tools we have developed for analysing volume
     EM datasets, highlighting some of the challenges encountered when developing such
     workflows. Next, I will go on to describe the work of&nbsp;CCP-volumeEM (https://www.ccp-volumeem.ac.uk/),
@@ -28660,14 +28706,15 @@ resources:
     sustainable software development. This community effort aims to reduce the entry
     barrier for the reproducible use and development of the latest data science and
     AI tools by the volume EM community, and beyond. In addition to a range of software
-    development efforts, I will describe our community consolidation and training initiatives,
-    which are key elements in ensuring the best tools are in the hands of end-users.
-  
-  
-  
-  
+    development efforts, I will describe our community consolidation and training
+    initiatives, which are key elements in ensuring the best tools are in the hands
+    of end-users.
+
+
+
+
     &nbsp;
-  
+
     '
   license: cc-by-4.0
   name: 'Building Together: Open Tools, AI Segmentation, and Community Infrastructure
@@ -28678,24 +28725,22 @@ resources:
   url:
   - https://zenodo.org/records/22643394
   - https://doi.org/10.5281/zenodo.22643394
-  
+  uuid: ba815c01-0e1b-4632-922e-4e3c1e0b0a07
 - authors:
   - Massei, Riccardo
-  description: '
-    Sub-sample images:&nbsp; Images of cytoplasm to nucleus translocation of the transcription
-    factor NF&kappa;B in MCF7 (human breast adenocarcinoma cell line) and A549 (human
-    alveolar basal epithelial) cells in response to TNF&alpha; concentration. Images
-    are at 10x objective magnification. The plate was acquired at Vitra Bioscience on
-    the CellCard reader. For each well there is one field with two images: a nuclear
-    counterstain (DAPI) image and a signal stain (FITC) image. Image size is 1360 x
-    1024 pixels. Images are in 8-bit BMP format.
-  
+  description: ' Sub-sample images:&nbsp; Images of cytoplasm to nucleus translocation
+    of the transcription factor NF&kappa;B in MCF7 (human breast adenocarcinoma cell
+    line) and A549 (human alveolar basal epithelial) cells in response to TNF&alpha;
+    concentration. Images are at 10x objective magnification. The plate was acquired
+    at Vitra Bioscience on the CellCard reader. For each well there is one field with
+    two images: a nuclear counterstain (DAPI) image and a signal stain (FITC) image.
+    Image size is 1360 x 1024 pixels. Images are in 8-bit BMP format.
+
     Source: https://bbbc.broadinstitute.org/BBBC014
-  
+
     Citation: Ljosa, Vebjorn, Katherine L. Sokolnicki, and Anne E. Carpenter. "Annotated
     high-throughput microscopy image sets for validation." Nature methods 9.7 (2012):
-    637-637. https://doi.org/10.1038/nmeth.2083
-    '
+    637-637. https://doi.org/10.1038/nmeth.2083 '
   license: cc-by-4.0
   name: Galaxy Training Data for "Overview of the Galaxy OMERO-suite"
   num_downloads: 4716
@@ -28704,6 +28749,7 @@ resources:
   url:
   - https://zenodo.org/records/14205500
   - https://doi.org/10.5281/zenodo.14205500
+  uuid: b9530b53-bb00-43a3-b7d4-58b814a11998
 - authors:
   - Knapp, Sarah
   - Korn, Patricia
@@ -28729,6 +28775,7 @@ resources:
   url:
   - https://zenodo.org/records/23164624
   - https://doi.org/10.5281/zenodo.23164624
+  uuid: a23353af-3474-476b-a4a4-efe695aa4b0a
 - authors:
   - Sun, Yi
   - Massei, Riccardo
@@ -28744,6 +28791,7 @@ resources:
   url:
   - https://zenodo.org/records/23157247
   - https://doi.org/10.5281/zenodo.23157247
+  uuid: 97cb5b9a-20b5-484f-a3a3-7de5e765e137
 - authors:
   - Baldenius, Marie Tovelill
   - Mohr, Inga
@@ -28767,6 +28815,7 @@ resources:
   url:
   - https://zenodo.org/records/22773022
   - https://doi.org/10.5281/zenodo.22773022
+  uuid: acdeb57f-4d50-4357-b1c2-0d6dc16c89ad
 - authors:
   - Bischof, Johanna
   description: Workshop material for the SPAOM2026 Community Workshop on Strategic
@@ -28779,38 +28828,11 @@ resources:
   url:
   - https://zenodo.org/records/23138292
   - https://doi.org/10.5281/zenodo.23138292
-
+  uuid: c290550c-4b87-48f1-b444-1c53fcfe1cb5
 - authors:
   - Cuenca, Marina Belen
   - Corbat, Agustin Andres
   - Vellutini, Bruno C.
-  description: "This repository contains the materials (program, lectures, tutorials,\
-    \ etc.) of the Light-Sheet Image Analysis Workshop organized by LiSIUM that took\
-    \ place between 5\u20139 January 2026 at the Center for Integrative Biology of Universidad\
-    \ Mayor in Santiago, Chile. All the contents of the workshop are available online\
-    \ at bruvellu.github.io/light-sheet-image-analysis-workshop-2026."
-  license: cc-by-4.0
-  name: Repository for the Light-Sheet Image Analysis Workshop 2026
-  num_downloads: 12
-  publication_date: '2026-01-12'
-  submission_date: '2026-10-11T15:29:48.931213'
-  tags:
-  - Light Sheet Microscopy
-  url:
-  - https://zenodo.org/records/18247227
-  - https://doi.org/10.5281/zenodo.18247227
-  - https://github.com/bruvellu/light-sheet-image-analysis-workshop-2026/
-  - https://bruvellu.github.io/light-sheet-image-analysis-workshop-2026/
-  
-  - authors:
-  - Anemone, Annasofia
-  - Capozza, Martina
-  - Arena, Francesca
-  - Zullino, Sara
-  - Bardini, Paola
-  - Terreno, Enzo
-  - Longo, Dario
-  - Aime, Silvio
   description: 'June image of the NFDI4BIOIMAGE wall calendar 2026 contributed by
     Dario Longo. The image can be found here:&nbsp;https://eubi-xnat.hpc4ai.unito.it/app/template/XDATScreen_report_xnat_projectData.vm/search_element/xnat:projectData/search_field/xnat:projectData.ID/search_value/glint_glucose-3OMG).
 
@@ -28829,14 +28851,17 @@ resources:
   num_downloads: 0
   publication_date: '2026-10-08'
   submission_date: '2026-10-13T18:04:30.494739'
+  tags:
+  - Light Sheet Microscopy
   url:
   - https://zenodo.org/records/23239344
   - https://doi.org/10.5281/zenodo.23239344
+  uuid: 16027e1f-30a4-4017-bc0f-494e221d3985
 - authors:
   - Strotmann, Vivien
   - Stahl, Yvonne
-  - "Garc\xEDa-G\xF3mez, Monica L."
-  - "Kroo\xDF, Ksenia"
+  - García-Gómez, Monica L.
+  - Krooß, Ksenia
   description: 'May image of the NFDI4BIOIMAGE wall calendar 2026, contributed by
     Vivien Strotmann. The original image can be found in BioImage Archive: https://doi.org/10.6019/S-BIAD1636
 
@@ -28855,8 +28880,9 @@ resources:
   url:
   - https://zenodo.org/records/23239348
   - https://doi.org/10.5281/zenodo.23239348
+  uuid: b0b8568f-9a1a-4960-ade1-0f5d0fca043a
 - authors:
-  - "M\xF6ller, Katr\xEDn"
+  - Möller, Katrín
   - Villani, Ambra
   - Kemmer, Isabel
   description: 'April image of the NFDI4BIOIMAGE wall calendar 2026, contributed by
@@ -28879,6 +28905,7 @@ resources:
   url:
   - https://zenodo.org/records/23238751
   - https://doi.org/10.5281/zenodo.23238751
+  uuid: 494dfe6b-987c-4448-9ccb-f99072631af1
 - authors:
   - Rotte, Nadja
   - Wendt, Jens
@@ -28904,6 +28931,7 @@ resources:
   url:
   - https://zenodo.org/records/23164937
   - https://doi.org/10.5281/zenodo.23164937
+  uuid: f194a33e-d967-42d1-b5ba-4930c3cc0ee1
 - authors:
   - Wetzker, Cornelia
   - Leomil Zoccoler, Marcelo
@@ -28937,6 +28965,7 @@ resources:
   url:
   - https://zenodo.org/records/23495828
   - https://doi.org/10.5281/zenodo.23495828
+  uuid: 68082ebd-4e75-420e-b481-0e46fe46bed1
 - authors:
   - Kibui, Pauline Wanjiku
   description: 'July image of the NFDI4BIOIMAGE wall calendar 2026 contributed by
@@ -28962,6 +28991,7 @@ resources:
   url:
   - https://zenodo.org/records/23495611
   - https://doi.org/10.5281/zenodo.23495611
+  uuid: 525d8e6b-96f9-47ab-9cc9-5ac007c4c9c9
 - authors:
   - Wendt, Jens
   description: 'These are the slides for the short workshop "OMERO Plugin/Script Hub"
@@ -28983,6 +29013,7 @@ resources:
   url:
   - https://zenodo.org/records/23417015
   - https://doi.org/10.5281/zenodo.23417015
+  uuid: 3bb39ac4-3472-4f5e-ba28-6d45a7364bdc
 - authors:
   - Kandpal, Niraj
   - Zentis, Peter
@@ -29012,6 +29043,7 @@ resources:
   url:
   - https://zenodo.org/records/18199881
   - https://doi.org/10.5281/zenodo.18199881
+  uuid: 1b6782f4-45e6-40e7-a627-8c3aa2f28d64
 - authors:
   - Kandpal, Niraj
   - Bortolomeazzi, Michele
@@ -29029,6 +29061,7 @@ resources:
   url:
   - https://zenodo.org/records/23318812
   - https://doi.org/10.5281/zenodo.23318812
+  uuid: a99031b5-2f74-43c1-8356-40c6ab7970cb
 - authors:
   - Kandpal, Niraj
   - Zentis, Peter
@@ -29051,6 +29084,7 @@ resources:
   url:
   - https://zenodo.org/records/23318297
   - https://doi.org/10.5281/zenodo.23318297
+  uuid: 127b3025-e231-435c-aa7b-314599954f97
 - authors:
   - Kandpal, Niraj
   description: Presentation slides from RDM4Mic 2025. The pdf slides give an overview
@@ -29066,6 +29100,7 @@ resources:
   url:
   - https://zenodo.org/records/17487264
   - https://doi.org/10.5281/zenodo.17487264
+  uuid: dbf74c1e-a5c4-414a-b8ab-f46606e8297a
 - authors:
   - Kandpal, Niraj
   - Zentis, Peter
@@ -29085,6 +29120,7 @@ resources:
   url:
   - https://zenodo.org/records/15033241
   - https://doi.org/10.5281/zenodo.15033241
+  uuid: 1b70ef52-050c-43e5-bece-b721c2a749f3
 - authors:
   - Schmidt, Christian
   - Hanne, Janina
@@ -29124,14 +29160,15 @@ resources:
     researchers to manage, analyse, share and ultimately reuse the resulting data
     is an equally important component of open imaging infrastructure.'
   license: cc-by-4.0
-  name: "Connecting communities through FAIR data \u2013 the research data management\
-    \ (RDM) projects NFDI4BIOIMAGE and I3D:bio"
+  name: Connecting communities through FAIR data – the research data management (RDM)
+    projects NFDI4BIOIMAGE and I3D:bio
   num_downloads: 0
   publication_date: '2026-10-27'
   submission_date: '2026-10-27T16:19:12.281373'
   url:
   - https://zenodo.org/records/23685962
   - https://doi.org/10.5281/zenodo.23685962
+  uuid: df52a16c-fc0e-4763-8c40-e3f15927dbab
 - authors:
   - Falk, Henning
   description: 'December image of the NFDI4BIOIMAGE wall calendar 2026. The cartoon
@@ -29144,6 +29181,7 @@ resources:
   url:
   - https://zenodo.org/records/23528568
   - https://doi.org/10.5281/zenodo.23528568
+  uuid: 094c9b5b-e435-4fd7-b5f6-e904cb7d183d
 - authors:
   - Mohr, Inga
   description: 'November image of the NFDI4BIOIMAGE wall calendar 2026 contributed
@@ -29170,6 +29208,7 @@ resources:
   url:
   - https://zenodo.org/records/23528455
   - https://doi.org/10.5281/zenodo.23528455
+  uuid: ddcbd50e-3513-4c72-a309-bb74dc898574
 - authors:
   - Rudlaff, Rachel M
   - Kraemer, Stephan
@@ -29199,11 +29238,12 @@ resources:
   url:
   - https://zenodo.org/records/23527908
   - https://doi.org/10.5281/zenodo.23527908
+  uuid: e7db5400-7014-420e-a60a-545bac4b96dd
 - authors:
   - Purser, Autun
   - Boehringer, Lilian
   - Hehemann, Laura
-  - "Wenzh\xF6fer, Frank"
+  - Wenzhöfer, Frank
   description: 'September image of the NFDI4BIOIMAGE wall calender 2026. The original
     image can be found in PANGAEA: https://doi.org/10.1594/PANGAEA.932827
 
@@ -29226,6 +29266,7 @@ resources:
   url:
   - https://zenodo.org/records/23527461
   - https://doi.org/10.5281/zenodo.23527461
+  uuid: 573a1a8b-a1d6-49ea-80da-3c0911b5bcd5
 - authors:
   - Kuzikov, Maria
   - Reinshagen, Jeanette
@@ -29255,8 +29296,9 @@ resources:
   url:
   - https://zenodo.org/records/23238179
   - https://doi.org/10.5281/zenodo.23238179
+  uuid: 3cfaba5f-4705-41e0-b1a5-5dc0a44c5d24
 - authors:
-  - "Rodr\xEDguez de la Ballina, Laura"
+  - Rodríguez de la Ballina, Laura
   - Corbat, Agustin Andres
   license: cc-by-4.0
   name: Navigating bioimage analysis
@@ -29266,48 +29308,49 @@ resources:
   url:
   - https://zenodo.org/records/23504309
   - https://doi.org/10.5281/zenodo.23504309
-
+  uuid: 0b2eb718-2e88-4f47-9035-deefcecc2fec
 - authors:
   - Marsh-Wakefield, Felix
   description: 'There are four zipped files shared here.
-  
+
     UnumLocalia
-  
-    This contains the provided data to run UnumLocalia. This includes four cores: core01
-    (tumour HCC liver), core02 (non-tumour HCC liver), core03 (human tonsil), and core04
-    (human hepatocellular adenoma). Each core contains Xenium transcripts (including
-    cell borders), COMET staining (ome.zarr file, marker thresholds), and H&amp;E imaging
-    (ome.zarr file). Alignment matrices are provided for the COMET and H&amp;E images
-    to align with Xenium data (which can be aligned and visualised using UnumLocalia).
-  
+
+    This contains the provided data to run UnumLocalia. This includes four cores:
+    core01 (tumour HCC liver), core02 (non-tumour HCC liver), core03 (human tonsil),
+    and core04 (human hepatocellular adenoma). Each core contains Xenium transcripts
+    (including cell borders), COMET staining (ome.zarr file, marker thresholds), and
+    H&amp;E imaging (ome.zarr file). Alignment matrices are provided for the COMET
+    and H&amp;E images to align with Xenium data (which can be aligned and visualised
+    using UnumLocalia).
+
     Cell_quantifications
-  
-    This contains single cells from each of the cores with quantified transcripts (Xenium)
-    and protein (COMET) expression and COMET protein thresholds. These were generated
-    in UnumLocalia, using the default Xenium cell masks. These data were used to generate
-    the figures in the associated paper.
-  
+
+    This contains single cells from each of the cores with quantified transcripts
+    (Xenium) and protein (COMET) expression and COMET protein thresholds. These were
+    generated in UnumLocalia, using the default Xenium cell masks. These data were
+    used to generate the figures in the associated paper.
+
     COMET_cell_masks
-  
+
     This contains cell masks for each of the cores generated using COMET data in QuPath
     (v0.6.0) using InstaSeg (model fluorescence_nuclei_and_cells-0.1.1). These masks
     can be read into UnumLocalia as an alternative cell mask.
-  
+
     COMET_ome_tiff
-  
+
     This contains ome.tiff files for each of the cores. This is an alternative format
     that can more easily be read into software like QuPath.
-  
+
     &nbsp;
-  
+
     Citation
-  
+
     Please cite the bioRxiv paper associated with these data:
-  
-    Duchini E, Tsao C, Madore J, Ashhurst T, De Almeida Silva J, Shin J, Gupta R, McCaughan
-    G, Palendira U, Liu K, Ferguson A*, Marsh-Wakefield F*. An open multimodal spatial
-    resource integrating same-tissue transcriptomics, proteomics, and histology. *Authors
-    contributed equally. bioRxiv&nbsp;2026.08.17.742355;&nbsp;doi:&nbsp;https://doi.org/10.64898/2026.08.17.742355'
+
+    Duchini E, Tsao C, Madore J, Ashhurst T, De Almeida Silva J, Shin J, Gupta R,
+    McCaughan G, Palendira U, Liu K, Ferguson A*, Marsh-Wakefield F*. An open multimodal
+    spatial resource integrating same-tissue transcriptomics, proteomics, and histology.
+    *Authors contributed equally. bioRxiv&nbsp;2026.08.17.742355;&nbsp;doi:&nbsp;https://doi.org/10.64898/2026.08.17.742355'
   license: cc-by-4.0
   name: An open multimodal spatial resource integrating same-tissue transcriptomics,
     proteomics, and histology
@@ -29317,7 +29360,7 @@ resources:
   url:
   - https://zenodo.org/records/21713660
   - https://doi.org/10.5281/zenodo.21713660
-  
+  uuid: 993d2c97-5f33-4ecd-8657-e71d8c61af65
 - authors:
   - Lu, Zhaoqi
   - Yuan, Zexin
@@ -29331,7 +29374,7 @@ resources:
   url:
   - https://zenodo.org/records/20413892
   - https://doi.org/10.5281/zenodo.20413892
-  
+  uuid: 761146ba-7056-4d07-8a85-47acced6c760
 - authors:
   - ziyan huang
   - Ming Hu
@@ -29347,6 +29390,7 @@ resources:
   tags: TODO
   type: GitHub Repository
   url: https://github.com/uni-medical/Project-Imaging-X
+  uuid: a9147164-b70e-48a4-9164-9b8a678809d5
 - authors:
   - Haase, Robert
   description: 'This slide deck introduces us to the very basics needed to perform
@@ -29360,6 +29404,7 @@ resources:
   url:
   - https://zenodo.org/records/24082016
   - https://doi.org/10.5281/zenodo.24082016
+  uuid: f41c1c01-620b-49de-99f9-8fc5305ee383
 - authors:
   - Haase, Robert
   description: 'In this slide deck we dive into AI-assisted Data Analysis, with a
@@ -29383,6 +29428,7 @@ resources:
   url:
   - https://zenodo.org/records/24495667
   - https://doi.org/10.5281/zenodo.24495667
+  uuid: 9b5a9bd7-7059-404e-a88c-5b4870fad76a
 - authors:
   - Wendt, Jens
   - Zobel, Thomas
@@ -29425,6 +29471,7 @@ resources:
   url:
   - https://zenodo.org/records/24343953
   - https://doi.org/10.5281/zenodo.24343953
+  uuid: da8ba35d-e578-4dd6-9762-cd370ee886f9
 - authors:
   - Moore, Josh
   description: '
@@ -29440,6 +29487,7 @@ resources:
   url:
   - https://zenodo.org/records/24299949
   - https://doi.org/10.5281/zenodo.24299949
+  uuid: ddd70629-dec6-4b2a-b7e3-f866292eef77
 - authors:
   - BIOP staff
   description: 'Initial description : https://forum.image.sc/t/qupath-omero-weird-pyramid-levels/65484
@@ -29453,6 +29501,7 @@ resources:
   url:
   - https://zenodo.org/records/24464876
   - https://doi.org/10.5281/zenodo.24464876
+  uuid: c2fac98d-6016-489e-a948-85b391a7b940
 - authors:
   - Chiaruttini, Nicolas
   description: See PR https://github.com/ome/bioformats/pull/4511These 2 files can
@@ -29466,6 +29515,7 @@ resources:
   url:
   - https://zenodo.org/records/24363428
   - https://doi.org/10.5281/zenodo.24363428
+  uuid: d3c0e109-5de7-4523-8859-d8509434cf38
 - authors:
   - Felder, Alessandro
   - Cooper, Jonathan
@@ -29482,6 +29532,7 @@ resources:
   url:
   - https://zenodo.org/records/24373035
   - https://doi.org/10.5281/zenodo.24373035
+  uuid: a74db3de-35d8-4c58-92d3-cfd42cd11d49
 - authors:
   - Zobel, Thomas
   description: 'Dr. Thomas Zobel presented this talk at the 11th RDM4Mic Meeting on
@@ -29516,6 +29567,7 @@ resources:
   url:
   - https://zenodo.org/records/24681050
   - https://doi.org/10.5281/zenodo.24681050
+  uuid: 667a0aae-e1ea-45d5-aa09-ab6f14ac247b
 - authors:
   - Kuttler, Fabien
   description: 'The xcde file, aquired by MetaXpress, cannot be open with BioFormats
@@ -29541,8 +29593,9 @@ resources:
   url:
   - https://zenodo.org/records/24465906
   - https://doi.org/10.5281/zenodo.24465906
+  uuid: 3e6489de-2622-4181-9a83-92273d479403
 - authors:
-  - "M\xFCller, Maximilian E."
+  - Müller, Maximilian E.
   - Heber, Maximilian
   description: NFDI4BIOIMAGE ist ein seit 2023 bestehendes Konsortium der Nationalen
     Forschungsdaten Infrastruktur (NFDI) und befasst sich mit dem Forschungsdatenmanagement
@@ -29562,6 +29615,7 @@ resources:
   url:
   - https://zenodo.org/records/24817262
   - https://doi.org/10.5281/zenodo.24817262
+  uuid: a5805193-a2d4-4296-b3d8-b06b5b3a8526
 - authors:
   - Corbat, Agustin Andres
   - PIETRASANTA, LIA
@@ -29583,6 +29637,7 @@ resources:
   url:
   - https://zenodo.org/records/24750028
   - https://doi.org/10.5281/zenodo.24750028
+  uuid: b8abb7a6-c9e9-404c-b2fc-997dd45d06d5
 - authors:
   - Corbat, Agustin Andres
   description: 'The talk was presented at GloBIAS 2026 Workshop Dortmund in the session
@@ -29606,3 +29661,4 @@ resources:
   url:
   - https://zenodo.org/records/24344771
   - https://doi.org/10.5281/zenodo.24344771
+  uuid: 94014a6d-bb93-4e6b-922d-24283dee8bd2
