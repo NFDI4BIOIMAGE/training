@@ -29606,3 +29606,78 @@ resources:
   url:
   - https://zenodo.org/records/24344771
   - https://doi.org/10.5281/zenodo.24344771
+- authors:
+  - Kemmer, Isabel
+  - Euro-BioImaging ERIC
+  description: 'This document is intended as an adaptable template with guiding questions
+    to assist in data policy development. It gives guidance on which broad sections
+    to consider as well as which questions to answer in those sections. It also links
+    to some openly available imaging facility policies for inspiration, but this list
+    is not exhaustive. This document does not give specific advice on data management
+    best practices nor does it give legal advice on how to formally approve such a
+    policy.
+
+    The following sections covered:&nbsp;
+
+    1. Purpose, scope, and applicability2. Roles and responsibilities3. Data types
+    and data ownership4. Data quality, management and FAIR data5. Storage and backup6.
+    Data access and transfer7. Data retention, archiving and deletion8. Data security9.
+    Open science, publication and acknowledgement10. Compliance and exceptions11.
+    Contacts and policy review'
+  license: cc-by-4.0
+  name: Guiding questions for developing a research data policy for an imaging core
+    facility
+  num_downloads: 11
+  publication_date: '2026-12-07'
+  submission_date: '2026-12-16T04:59:41.590895'
+  url:
+  - https://zenodo.org/records/24925615
+  - https://doi.org/10.5281/zenodo.24925615
+- authors:
+  - Altahini, Saleh
+  description: 'This dataset provides a reference collection of&nbsp;17 multi-dimensional
+    .msr&nbsp;microscopy recordings acquired with Imspector Pro (LaVision BioTec /
+    Miltenyi Biotec, Ti:Sa resonant scanning two-photon setup) together with 14 accompanying
+    .PNG Imspector Pro UI screenshots documenting the exact acquisition parameters.
+
+    The dataset was created to support development, testing, and validation of open-source
+    file readers, specifically OME Bio-Formats.'
+  license: cc-by-4.0
+  name: Imspector Pro (.msr) Multi-Dimensional Microscopy Reference Dataset
+  num_downloads: 21
+  publication_date: '2026-12-14'
+  submission_date: '2026-12-16T05:00:14.170105'
+  url:
+  - https://zenodo.org/records/25196810
+  - https://doi.org/10.5281/zenodo.25196810
+- authors:
+  - Olvera Cabrera, Daniel
+  description: 'Four images for testing EXIF GPS metadata extraction in Bio-Formats.
+
+
+
+
+
+    Two images contain GPS latitude and longitude.
+
+
+
+
+
+
+
+    Two images do not contain GPS coordinates.
+
+
+
+
+
+    the images were tested using a proposed modification to EXIFServiceImpl.'
+  license: cc-by-4.0
+  name: JPEG EXIF GPS metadata test dataset for Bio-Formats
+  num_downloads: 10
+  publication_date: '2026-12-10'
+  submission_date: '2026-12-16T05:00:14.688029'
+  url:
+  - https://zenodo.org/records/25042713
+  - https://doi.org/10.5281/zenodo.25042713
